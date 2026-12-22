@@ -11,7 +11,7 @@
       "size": 12775784,
       "download_url": "https://github.com/deadfozen/WikiVerse-Mods/releases/download/kibermod_demo/kibermod_demo.zip",
       "sha256": "e72e314a736e3f2215138f71909d95d15ede62bb2ec019767482b033849f546e",
-      "install_dir": "kibermod",
+      "install_dir": "kibermod_demo",
       "supported_game_version": "Everlasting Summer 1.6"
     }
   ]
