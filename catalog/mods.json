@@ -1,5 +1,18 @@
 {
   "catalog_version": 1,
   "updated_at": "2026-12-23",
-  "mods": []
+  "mods": [
+    {
+      "id": "kibermod",
+      "name": "Путёвка в ад, или как я стал кибернетиком",
+      "version": "0.1.0",
+      "author": "WikiVerse Team",
+      "description": "Демонстрационная версия мода для Everlasting Summer.",
+      "size": 12775784,
+      "download_url": "https://github.com/deadfozen/WikiVerse-Mods/releases/download/kibermod_demo/kibermod_demo.zip",
+      "sha256": "e72e314a736e3f2215138f71909d95d15ede62bb2ec019767482b033849f546e",
+      "install_dir": "kibermod",
+      "supported_game_version": "Everlasting Summer 1.6"
+    }
+  ]
 }
